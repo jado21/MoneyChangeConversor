@@ -29,13 +29,12 @@ public class Main {
                     break;
                 case 2:
                     System.out.println("You choose option "+opcion);
+                    Menu.subMenuConsulta();
                     break;
                 case 3:
                     System.out.println("You choose option "+opcion);
                     System.out.println("Thanks for your time, until next time");
                     break;
-                case 4:
-                    controlador.monedasSoportadas();
                 default:
                     System.out.println("We don't have that option yet");
                     break;
