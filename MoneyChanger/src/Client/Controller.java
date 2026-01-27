@@ -1,6 +1,7 @@
 package Client;
 
 import ClassAPI.Codes;
+import ClassAPI.Converter;
 import ClassAPI.ExchangeRate;
 import com.google.gson.Gson;
 
@@ -18,6 +19,32 @@ public class Controller {
     final protected String APIKEY = "780abb20b30c65288eea21dd";
     Codes data = new Codes();
     ExchangeRate cambios = new ExchangeRate();
+    Converter conversor = new Converter();
+
+    public void convertirMoneda(String base, String destino,Double cantidad){
+        HttpClient client = HttpClient.newHttpClient();
+
+        HttpRequest solicitud = HttpRequest.newBuilder()
+                .uri(URI.create("https://v6.exchangerate-api.com/v6/"+APIKEY+"/pair/"+base+"/"+destino+"/"+cantidad))
+                .GET()
+                .build();
+
+        HttpResponse<String> response;
+
+        try {
+            response = client.send(
+                    solicitud,
+                    HttpResponse.BodyHandlers.ofString()
+            );
+        } catch (IOException | InterruptedException e) {
+            throw new RuntimeException(e);
+        }
+
+        conversor=gson.fromJson(response.body(),Converter.class);
+        System.out.println("The amount is -> "+ cantidad +" x "+conversor.getConversionRate());
+        System.out.println("Conversion Rate : "+conversor.getConversionRate());
+        System.out.println("Converison Result : "+conversor.getResultado());
+    }
 
     public void monedasSoportadas(){
         HttpClient client = HttpClient.newHttpClient();

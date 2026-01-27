@@ -2,10 +2,9 @@
 <project version="4">
   <component name="ChangeListManager">
     <list default="true" id="6cb81b71-75fc-49ad-b524-4210921393e9" name="Changes" comment="">
-      <change afterPath="$PROJECT_DIR$/src/ClassAPI/ExchangeRate.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/ClassAPI/Converter.java" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/src/Artifact/Menu.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/Artifact/Menu.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/ClassAPI/Codes.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/ClassAPI/Codes.java" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/src/Client/Controller.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/Client/Controller.java" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/src/Main.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/Main.java" afterDir="false" />
     </list>

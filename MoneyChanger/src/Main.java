@@ -26,6 +26,7 @@ public class Main {
             switch (opcion){
                 case 1:
                     System.out.println("You choose option "+opcion);
+                    Menu.subMenuConvertir();
                     break;
                 case 2:
                     System.out.println("You choose option "+opcion);
